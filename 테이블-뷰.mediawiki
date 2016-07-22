@@ -1,0 +1,4 @@
+{{colbegin}}
+{{lorem}}
+{{lorem}}
+{{colend}}
