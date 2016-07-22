@@ -1,8 +1,0 @@
-{{col-begin}}
-{{col-2}}
-=== Header of 1st column ===
-Paste 1st column content here
-{{col-2}}
-=== Header of 2nd column  ===
-Paste 2nd column content here
-{{col-end}}
